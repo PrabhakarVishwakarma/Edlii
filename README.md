@@ -1,8 +1,8 @@
-# https://edlii.netlify.app/
+
 # Edlii – Making Education Transparent
 
 Live Website:  
-https://prabhakarvishwakarma.github.io/edlii/
+https://edlii.netlify.app/
 
 ---
 
